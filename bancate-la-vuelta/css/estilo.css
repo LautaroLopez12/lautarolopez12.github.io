@@ -37,3 +37,96 @@ body {
   margin: 6px 0 0;
   font-size: 12px;
 }
+
+#contenedor {
+  position: relative;
+  container-type: inline-size;
+}
+
+#solicitud {
+  position: absolute;
+  inset: 9.5cqw 8cqw 1.5cqw;
+  font-size: 1.6cqw;
+}
+
+#solicitud[hidden] {
+  display: none;
+}
+
+#solicitud .campos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1cqw 2.5cqw;
+}
+
+#solicitud label {
+  position: relative;
+  height: 5.4cqw;
+  font-weight: bold;
+  color: #ffd23a;
+}
+
+#solicitud textarea {
+  display: block;
+  position: absolute;
+  height: 3.3cqw;
+  resize: none;
+  overflow: hidden;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 0.3cqw;
+  padding: 0.55cqw 1cqw;
+  font: inherit;
+  font-weight: normal;
+  color: #efe6d2;
+  background: rgba(11, 8, 16, 0.94);
+  border: 0.2cqw solid #a3141f;
+  outline: none;
+}
+
+#solicitud textarea:focus {
+  z-index: 1;
+  height: 7cqw;
+  background: #0b0810;
+  overflow: auto;
+  border-color: #ffd23a;
+}
+
+#solicitud textarea::placeholder {
+  color: #9a8f80;
+}
+
+#solicitud p {
+  margin: 1.1cqw 0;
+  text-align: center;
+}
+
+#solicitud .botones {
+  display: flex;
+  justify-content: center;
+  gap: 2.5cqw;
+}
+
+#solicitud button,
+#solicitud a {
+  width: 26cqw;
+  padding: 0.5cqw 0;
+  box-sizing: border-box;
+  font: 2.8cqw "Metal Mania", Impact, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  color: #efe6d2;
+  background: #0b0810;
+  border: 0.3cqw solid #a3141f;
+  cursor: pointer;
+}
+
+#solicitud a,
+#solicitud button:focus-visible {
+  color: #0b0810;
+  background: #ffd23a;
+}
+
+#solicitud a:focus-visible {
+  outline: 0.4cqw solid #efe6d2;
+}
